@@ -1,0 +1,6 @@
+{
+  "name": "OptikArs — Visualisasi Topologi FTTH",
+  "description": "Skema topologi teknologi Fiber To The Home (FTTH) interaktif berbasis SVG dan D3.js dengan animasi alur data cahaya dan mode gelap.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
